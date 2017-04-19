@@ -16,13 +16,13 @@ ant
 修改Tomcat/webapps/source/WEB-INF/web.xml配置文件
 <context-param>
     <param-name>CONFIGURATION</param-name>
-    <param-value>/home/hanzhen/mnt/opengrok/etc/configuration.xml</param-value>
+    <param-value>data dir/etc/configuration.xml</param-value>
     <description>Full path to the configuration file where OpenGrok can read it'
 s configuration</description>
   </context-param>
 
 建立源码索引:注意区分data directory and source root
-OPENGROK_VERBOSE=true OPENGROK_INSTANCE_BASE=/tank/opengrok \
-       ./OpenGrok index /tank/source
+
+OPENGROK_VERBOSE=true OPENGROK_INSTANCE_BASE=<data dir> ./OpenGrok index <source code dir>
 
 待续......
